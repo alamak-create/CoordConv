@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- netstandard2.0: .NET Framework 4.6.1+ / .NET Core / .NET 5+ / Unity / Xamarin から利用可能 -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>CoordConv</RootNamespace>
+    <AssemblyName>CoordConv</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Version>0.1.0</Version>
+    <Description>平面直角座標系・緯度経度・ECEF・ENU の座標変換ライブラリ</Description>
+  </PropertyGroup>
+
+</Project>
